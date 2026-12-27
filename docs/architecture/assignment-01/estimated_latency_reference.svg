@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" role="img" aria-labelledby="title desc">
+<title id="title">Estimated end-to-end delivery time</title><desc id="desc">Three illustrative architecture configurations deliver in 2.30, 4.00 and 1.90 seconds; all are below the 10-second deadline. No benchmark performed.</desc>
+<rect width="980" height="430" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#172535">
+<text x="34" y="40" font-size="26" font-weight="700" text-anchor="start" fill="#172535">End-to-end delivery time</text>
+<text x="34" y="66" font-size="14" font-weight="400" text-anchor="start" fill="#586878">Common snapshot and eight GPU predictions | indicative estimates only</text>
+<line x1="248.0" y1="112" x2="248.0" y2="326" stroke="#dce5eb" stroke-width="1.5" />
+<text x="248.0" y="350" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">0</text>
+<line x1="382.0" y1="112" x2="382.0" y2="326" stroke="#dce5eb" stroke-width="1.5" />
+<text x="382.0" y="350" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">2</text>
+<line x1="516.0" y1="112" x2="516.0" y2="326" stroke="#dce5eb" stroke-width="1.5" />
+<text x="516.0" y="350" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">4</text>
+<line x1="650.0" y1="112" x2="650.0" y2="326" stroke="#dce5eb" stroke-width="1.5" />
+<text x="650.0" y="350" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">6</text>
+<line x1="784.0" y1="112" x2="784.0" y2="326" stroke="#dce5eb" stroke-width="1.5" />
+<text x="784.0" y="350" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">8</text>
+<line x1="918.0" y1="112" x2="918.0" y2="326" stroke="#a33c36" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="918.0" y="350" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">10</text>
+<text x="918" y="97" font-size="14" font-weight="700" text-anchor="end" fill="#a33c36">10 s deadline</text>
+<text x="583.0" y="375" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">Seconds from common cutoff</text>
+<text x="234" y="160" font-size="15" font-weight="600" text-anchor="end" fill="#172535">Scheduled batch</text>
+<rect x="248.000" y="138.000" width="33.500" height="32.000" rx="2" fill="#d39b3b"/>
+<rect x="281.500" y="138.000" width="53.600" height="32.000" rx="2" fill="#6f9bc9"/>
+<rect x="335.100" y="138.000" width="40.200" height="32.000" rx="2" fill="#254e75"/>
+<rect x="375.300" y="138.000" width="26.800" height="32.000" rx="2" fill="#73b29a"/>
+<text x="411.1" y="160" font-size="15" font-weight="700" text-anchor="start" fill="#172535">2.30 s</text>
+<text x="234" y="232" font-size="15" font-weight="600" text-anchor="end" fill="#172535">Online sequential</text>
+<rect x="248.000" y="210.000" width="53.600" height="32.000" rx="2" fill="#6f9bc9"/>
+<rect x="301.600" y="210.000" width="187.600" height="32.000" rx="2" fill="#254e75"/>
+<rect x="489.200" y="210.000" width="26.800" height="32.000" rx="2" fill="#73b29a"/>
+<text x="525.0" y="232" font-size="15" font-weight="700" text-anchor="start" fill="#172535">4.00 s</text>
+<text x="234" y="304" font-size="15" font-weight="600" text-anchor="end" fill="#172535">Online, 4 ideal workers</text>
+<rect x="248.000" y="282.000" width="53.600" height="32.000" rx="2" fill="#6f9bc9"/>
+<rect x="301.600" y="282.000" width="46.900" height="32.000" rx="2" fill="#254e75"/>
+<rect x="348.500" y="282.000" width="26.800" height="32.000" rx="2" fill="#73b29a"/>
+<text x="384.3" y="304" font-size="15" font-weight="700" text-anchor="start" fill="#172535">1.90 s</text>
+<rect x="42.000" y="395.000" width="15.000" height="15.000" rx="2" fill="#d39b3b"/>
+<text x="64" y="407" font-size="13" font-weight="400" text-anchor="start" fill="#172535">Queue</text>
+<rect x="240.000" y="395.000" width="15.000" height="15.000" rx="2" fill="#6f9bc9"/>
+<text x="262" y="407" font-size="13" font-weight="400" text-anchor="start" fill="#172535">Fetch + validation</text>
+<rect x="486.000" y="395.000" width="15.000" height="15.000" rx="2" fill="#254e75"/>
+<text x="508" y="407" font-size="13" font-weight="400" text-anchor="start" fill="#172535">Inference</text>
+<rect x="726.000" y="395.000" width="15.000" height="15.000" rx="2" fill="#73b29a"/>
+<text x="748" y="407" font-size="13" font-weight="400" text-anchor="start" fill="#172535">Publish / return</text>
+</g></svg>

@@ -79,3 +79,9 @@ Use a separate copy of the inventory. The scenario in the README is hypothetical
 AI assistance: ChatGPT/Vector, 27 December 2026, inspected supplied synthetic records, coded and ran illustrative offline analysis, prepared reference documentation. The actual team must independently verify and complete its declared contributions. No actual release or deployment occurred.
 
 Repository note: the event-level saved_predictions.csv is generated locally by running the script against the instructor archive; it is deliberately not committed. The existing Assignment 1 files are unchanged. Only share this case within the authorized course cohort.
+
+## Supplemental reference chart
+
+AI-assisted plot of the computed synthetic case metrics. The team must verify and interpret these results independently.
+
+![Candidate MAE by segment](candidate_mae_reference.svg)

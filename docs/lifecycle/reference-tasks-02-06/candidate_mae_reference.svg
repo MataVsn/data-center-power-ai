@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="468" viewBox="0 0 980 468" role="img" aria-labelledby="title desc">
+<title id="title">Candidate comparison by segment</title><desc id="desc">MAE from the synthetic QAIRU power case. Candidate v2 improves average MAE but worsens the priority evening segment.</desc>
+<rect width="980" height="468" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#172535">
+<text x="34" y="40" font-size="26" font-weight="700" text-anchor="start" fill="#172535">Candidate quality by segment</text>
+<text x="34" y="66" font-size="14" font-weight="400" text-anchor="start" fill="#586878">Synthetic Power case | batches 1–8, labels available at batch 10 | lower is better</text>
+<line x1="205.0" y1="112" x2="205.0" y2="378" stroke="#d8e0e7" stroke-width="1.5" />
+<text x="205.0" y="401" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">0.00</text>
+<line x1="336.6" y1="112" x2="336.6" y2="378" stroke="#d8e0e7" stroke-width="1.5" />
+<text x="336.6" y="401" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">0.05</text>
+<line x1="468.2" y1="112" x2="468.2" y2="378" stroke="#d8e0e7" stroke-width="1.5" />
+<text x="468.2" y="401" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">0.10</text>
+<line x1="599.8" y1="112" x2="599.8" y2="378" stroke="#d8e0e7" stroke-width="1.5" />
+<text x="599.8" y="401" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">0.15</text>
+<line x1="731.4" y1="112" x2="731.4" y2="378" stroke="#d8e0e7" stroke-width="1.5" />
+<text x="731.4" y="401" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">0.20</text>
+<line x1="863.0" y1="112" x2="863.0" y2="378" stroke="#d8e0e7" stroke-width="1.5" />
+<text x="863.0" y="401" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">0.25</text>
+<text x="534.0" y="427" font-size="13" font-weight="400" text-anchor="middle" fill="#526473">Mean absolute error (kW)</text>
+<text x="191" y="160" font-size="15" font-weight="600" text-anchor="end" fill="#172535">Overall</text>
+<rect x="205.000" y="128.000" width="401.671" height="20.000" rx="2" fill="#8ba8c3"/>
+<text x="614.6706166666667" y="143" font-size="13" font-weight="600" text-anchor="start" fill="#172535">0.1526</text>
+<rect x="205.000" y="153.000" width="366.940" height="20.000" rx="2" fill="#254e75"/>
+<text x="579.9398413333333" y="168" font-size="13" font-weight="600" text-anchor="start" fill="#172535">0.1394</text>
+<text x="938" y="160" font-size="15" font-weight="700" text-anchor="end" fill="#24715b">-8.6%</text>
+<text x="191" y="244" font-size="15" font-weight="600" text-anchor="end" fill="#172535">Evening (priority)</text>
+<rect x="205.000" y="212.000" width="403.332" height="20.000" rx="2" fill="#8ba8c3"/>
+<text x="616.3322860000001" y="227" font-size="13" font-weight="600" text-anchor="start" fill="#172535">0.1532</text>
+<rect x="205.000" y="237.000" width="618.316" height="20.000" rx="2" fill="#254e75"/>
+<text x="831.3164586666667" y="252" font-size="13" font-weight="600" text-anchor="start" fill="#172535">0.2349</text>
+<text x="938" y="244" font-size="15" font-weight="700" text-anchor="end" fill="#a33c36">+53.3%</text>
+<text x="191" y="328" font-size="15" font-weight="600" text-anchor="end" fill="#172535">Daytime</text>
+<rect x="205.000" y="296.000" width="401.117" height="20.000" rx="2" fill="#8ba8c3"/>
+<text x="614.1167268888889" y="311" font-size="13" font-weight="600" text-anchor="start" fill="#172535">0.1524</text>
+<rect x="205.000" y="321.000" width="283.148" height="20.000" rx="2" fill="#254e75"/>
+<text x="496.14763555555555" y="336" font-size="13" font-weight="600" text-anchor="start" fill="#172535">0.1076</text>
+<text x="938" y="328" font-size="15" font-weight="700" text-anchor="end" fill="#24715b">-29.4%</text>
+<rect x="42.000" y="441.000" width="15.000" height="15.000" rx="2" fill="#8ba8c3"/>
+<text x="65" y="453" font-size="13" font-weight="400" text-anchor="start" fill="#172535">v1 current</text>
+<rect x="190.000" y="441.000" width="15.000" height="15.000" rx="2" fill="#254e75"/>
+<text x="213" y="453" font-size="13" font-weight="400" text-anchor="start" fill="#172535">v2 candidate</text>
+<text x="938" y="453" font-size="13" font-weight="400" text-anchor="end" fill="#526473">Change = (v2 - v1) / v1</text>
+</g></svg>

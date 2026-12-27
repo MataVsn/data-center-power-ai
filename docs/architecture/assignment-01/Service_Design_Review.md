@@ -130,3 +130,9 @@ Team deliverables before submission: confirm data/license and names; draw two di
 
 **Status: PROPOSED.** Team approval and the team's own diagrams are still required. The reviewer should independently check the assumptions, consistency of both timings and limitations of the dataset. Record the actual reviewers, date and final decision; do not imply approval or model deployment that has not occurred.
 
+
+## Supplemental review figure
+
+AI-assisted visualisation of the existing illustrative timing estimates (not measured performance, not a student-authored architecture diagram).
+
+![Illustrative latency comparison](estimated_latency_reference.svg)
