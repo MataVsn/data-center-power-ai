@@ -14,6 +14,6 @@ The project is intentionally open-ended: its initial scope is a forecast service
 
 The architecture case uses real public GPU-node telemetry as a research example. The Advanced MLOps case uses the supplied synthetic household-power records for the teaching exercise; those rows are not measurements from a data center. Keep restricted datasets outside the repository.
 
-Before submission the team verifies the assumptions, creates its own diagrams and analysis, agrees its ADR and confirms the official roster and syllabus declaration. The repository currently contains design-stage material, not a trained or deployed prediction service.
+On 27 December 2026, Temirlan reported team agreement on scheduled batch inference as primary, with online recomputation as fallback. Before submission the team verifies its assumptions, creates its own diagrams and analysis, and confirms the official roster and syllabus declaration. The repository currently contains design-stage material, not a trained or deployed prediction service.
 
 Earlier working material: [architecture worksheet](docs/architecture/assignment-01/service-design.md), [dataset and calculation research notes](docs/architecture/assignment-01/design-review-notes.md), [lifecycle evidence notes](docs/lifecycle/assignment-01/review-notes.md).

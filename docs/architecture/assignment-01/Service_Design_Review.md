@@ -40,6 +40,8 @@ The publisher describes 32 high-performance node training sessions using H100/B2
 
 **Task B3–B5 — component alternatives for your own drawings.** The model is bottom-up: forecast each GPU and sum the eight predictions. Discuss a batch worker triggered by the agreed schedule, a request handler triggered by operator demand, and a common service (validation, feature transforms, approved forecast model, aggregation, metadata). Both paths share the same immutable cutoff snapshot, and both return the result before the operator takes action. Show telemetry source, scheduler or request, validation, inference, combination, output publication and action; draw the service boundary and separate external responsibilities, including human review, telemetry acquisition and external operational safeguards. The course explicitly assigns drawing to the team. The following two Mermaid examples are AI-assisted illustrations for the team to understand, redraw and adapt (not a representation of diagrams authored by students).
 
+### Batch inference - reference diagram
+
 ```mermaid
 flowchart LR
   TEL["Telemetry source (external)"] --> BUF["Immutable cutoff snapshot"]
@@ -57,6 +59,8 @@ flowchart LR
   ERROR --> UI
   UI --> DEC["Human decision: flag / normal / manual review"]
 ```
+
+### Online inference - reference diagram
 
 ```mermaid
 flowchart LR
@@ -116,7 +120,7 @@ Batch publishes an immutable result record keyed by node and cutoff; online retu
 
 For simultaneous action requests at the same cutoff, input age at delivery is 2.3 s and 4.0 s respectively, ignoring upstream telemetry lag (which must be added equally if present). Between scheduled refreshes the cached result may become nearly one minute old; it must show cutoff/version and expire. With four ideal online workers, the inference stage becomes ceil(8/4) × 0.35 = 0.70 s, total 1.90 s; a single vectorized online request could also reduce overhead. These scenarios show why the workload and queueing assumptions matter. Confirm or replace the figures and calculate the final comparison from your own chosen assumptions.
 
-**Task C3–C7.** Candidate ADR title: "Select periodic bottom-up power forecasting with on-demand recomputation as fallback." The batch option suits periodic operator monitoring, produces a complete dashboard prediction per cycle and avoids repeated requests for the same information. Its disadvantage is stale results or missed batch execution; show snapshot age, set a TTL and suppress forecast-based alerts on invalid data. Online is responsive to a fresh request but repeated requests can add overhead and queueing. Both meet the illustrative deadline. An example reconsideration condition is p95 delivery above 10 s or missed/stale results on more than 1% of minute cycles, measured in a fixed representative trial. If online achieves lower p95 under identical inputs while meeting the freshness and cost targets, reconsider using it as primary. These thresholds are discussion targets only. No ADR acceptance, performance measurement or power savings is claimed.
+**Task C3–C7.** Candidate ADR title: "Select periodic bottom-up power forecasting with on-demand recomputation as fallback." The batch option suits periodic operator monitoring, produces a complete dashboard prediction per cycle and avoids repeated requests for the same information. Its disadvantage is stale results or missed batch execution; show snapshot age, set a TTL and suppress forecast-based alerts on invalid data. Online is responsive to a fresh request but repeated requests can add overhead and queueing. Both meet the illustrative deadline. An example reconsideration condition is p95 delivery above 10 s or missed/stale results on more than 1% of minute cycles, measured in a fixed representative trial. If online achieves lower p95 under identical inputs while meeting the freshness and cost targets, reconsider using it as primary. These thresholds are discussion targets only. The team subsequently confirmed the working architecture choice (see ADR review record). The timing and reconsideration thresholds remain illustrative until independently validated. No performance measurement or power savings is claimed.
 
 ### Current research informing the alternatives (not copied ADRs)
 - Dalland et al., [Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry](https://arxiv.org/abs/2612.15332), 9 December 2026, preprint. Bottom-up GPU forecasting with quantile PatchTST and adaptive correction; consider this as a later model comparison. Do not import the paper's reported accuracy as our own; the paper uses MIT Supercloud data and a different experiment.
@@ -128,7 +132,9 @@ Team deliverables before submission: confirm data/license and names; draw two di
 
 ## ADR review record
 
-**Status: PROPOSED.** Team approval and the team's own diagrams are still required. The reviewer should independently check the assumptions, consistency of both timings and limitations of the dataset. Record the actual reviewers, date and final decision; do not imply approval or model deployment that has not occurred.
+**Status: ACCEPTED as a working architecture choice, 27 December 2026.** Temirlan reported team confirmation of scheduled batch inference as the primary path, with on-demand online recomputation as fallback. This records the team's stated choice; independent verification of estimates, actual reviewer sign-off and the team's own diagrams/analysis have not been documented. No training, benchmark, deployment or physical power savings are claimed.
+
+Review references: [batch path](#batch-inference---reference-diagram), [online path](#online-inference---reference-diagram), [estimated latency](estimated_latency_reference.svg). Both diagrams are the existing AI-assisted examples, not student-authored diagrams.
 
 
 ## Supplemental review figure
