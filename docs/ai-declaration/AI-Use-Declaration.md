@@ -1,6 +1,6 @@
 # AI Use Declaration
 
-**Project:** Data Center Power Forecasting and AI Lifecycle Management  
+**Project:** AI Power Forecasting and Model Lifecycle Management  
 **Date:** 27 December 2026
 
 Our team uses Gemini, Claude and ChatGPT within a multi-agent orchestration workflow to support research and software engineering. The models are used to investigate technical problems, explore possible solutions, compare architectural approaches, clarify requirements and assist with the design and review of code.

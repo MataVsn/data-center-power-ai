@@ -1,20 +1,19 @@
-# Data Center Power Forecasting and AI Lifecycle Management
+# AI Power Forecasting and Model Lifecycle Management
 
-QAIRU AI+X, team coursework. One project, two related course tracks. The repository currently contains working documents, not an implemented prediction service.
+QAIRU AI+X coursework. The shared research theme is power-demand prediction for computing and data-center infrastructure and the reliable development, deployment and governance of forecasting models.
+
+The project is intentionally open-ended: its initial scope is a forecast service with a documented interface, evaluation and model lifecycle. The assignments use a concrete academic scenario for measurable design comparison, not a fixed commercial product. Possible later directions include energy-demand planning, monitoring, capacity management, workload scheduling support, cooling optimization or independent model assurance. Further requirements and evidence will determine which direction to pursue.
 
 ## Assignment 1
-- AI Systems Architecture and MLOps: [service design and ADR worksheet](docs/architecture/assignment-01/service-design.md)
-- Advanced MLOps and AI Lifecycle Management: [Power case working brief](docs/lifecycle/assignment-01/Power_Case_Brief_Working.docx)
-- [AI use declaration](docs/ai-declaration/AI-Use-Declaration.md)
 
-The team must complete and verify all marked decisions, diagrams and estimates, confirm official member names and provide the syllabus declaration where required. After finalising, commit and submit the repository URL, exact commit hash and document path. Keep the synthetic QAIRU teaching data outside this repository; it is restricted to the cohort exercise. The synthetic household-load case is not measured data-center telemetry.
+| Course | Working material |
+|---|---|
+| AI Systems Architecture and MLOps | [Service design and ADR review](docs/architecture/assignment-01/Service_Design_Review.md) |
+| Advanced MLOps and AI Lifecycle Management | [Power case brief](docs/lifecycle/assignment-01/Power_Case_Brief_Review.docx) |
+| AI assistance | [Declaration](docs/ai-declaration/AI-Use-Declaration.md), [additional review record](docs/ai-declaration/AI_Assistance_Review.md) |
 
-Future work: data validation and modelling, model comparison and approval rules, a batch/online inference service, deployment, monitoring and update-policy evaluation. No production deployment or training is claimed at this stage.
+The architecture case uses real public GPU-node telemetry as a research example. The Advanced MLOps case uses the supplied synthetic household-power records for the teaching exercise; those rows are not measurements from a data center. Keep restricted datasets outside the repository.
 
-## Updated review package (27 December 2026)
+Before submission the team verifies the assumptions, creates its own diagrams and analysis, agrees its ADR and confirms the official roster and syllabus declaration. The repository currently contains design-stage material, not a trained or deployed prediction service.
 
-- [Integrated architecture draft with illustrative diagrams and proposed calculations](docs/architecture/assignment-01/Service_Design_Review.md)
-- [Updated Power case brief for the team to verify](docs/lifecycle/assignment-01/Power_Case_Brief_Review.docx)
-- [AI assistance review record](docs/ai-declaration/AI_Assistance_Review.md)
-
-The course requires the team to create its own diagrams, analysis and architecture decision. The examples assist discussion; confirm official member names, check and adapt the assumptions, and complete the official disclosure before the final submission.
+Earlier working material: [architecture worksheet](docs/architecture/assignment-01/service-design.md), [dataset and calculation research notes](docs/architecture/assignment-01/design-review-notes.md), [lifecycle evidence notes](docs/lifecycle/assignment-01/review-notes.md).
