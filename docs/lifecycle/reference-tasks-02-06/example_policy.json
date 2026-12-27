@@ -1,0 +1,6 @@
+{
+  "purpose": "Illustrative policy for independent study, not an adopted team decision.",
+  "cost_assumptions": {"underestimate_weight": 2, "overestimate_weight": 1, "refit_credits": 4},
+  "candidate": {"min_relative_mae_improvement": 0.05, "max_relative_priority_harm": 0.05, "confidence": 0.95, "bootstrap_replicates": 10000, "seed": 20261227},
+  "updates": {"initial_offset_kW": 0, "fixed_batches": [11,15,19,23], "budget": 16, "alternative_budget": 8, "min_abs_offset_change_kW": 0.15, "min_priority_coverage": 0.8, "min_gap_batches": 2, "history_window_batches": 4}
+}

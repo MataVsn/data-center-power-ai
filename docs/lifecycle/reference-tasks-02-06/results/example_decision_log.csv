@@ -1,0 +1,4 @@
+case,model_version,batch,requested_use,evidence_ids,decision,reason,owner,reviewer,next_review,conditions
+power,v2,10,demand planning,power-snapshot-2; power-run-02,HOLD,"missing reviewer, review date or verified source",power operations lead,,unassigned,Illustrative computation; reviewer approval not obtained
+power,v1,26,demand planning,power-snapshot-1; power-run-01,RETIRE,Hypothetical owner withdrawal,power operations lead,example reviewer (fictional),not applicable,No new inference from retired v1; retain historic decisions
+power,none,26,demand planning,hypothetical retirement register,MANUAL_REVIEW,No eligible active version,example governance owner,example second reviewer,pending,Review pending requests manually; do not change historic decisions

@@ -1,0 +1,132 @@
+{
+  "posthoc_coverage_sensitivity": {
+    "spent": 8,
+    "refit_batches": [
+      18,
+      21
+    ],
+    "MAE_kW": {
+      "all": 0.2043327808201058,
+      "evening": 0.22009907433862436,
+      "daytime": 0.1990773496472663
+    }
+  },
+  "archive_sha256": "1a2793494f5eb8466787750dcd0212b13eaf4ec03c4cdd0c7ca83f5d4b6ab0f0",
+  "known_batch11": 579,
+  "candidate_comparison": {
+    "all": {
+      "events": 480,
+      "v1_mae_kW": 0.15261041666666667,
+      "v2_mae_kW": 0.13941483333333335,
+      "difference_kW": -0.013195583333333316,
+      "relative_change": -0.08646581027398184,
+      "paired_batch_bootstrap_ci_kW": [
+        -0.023267624479166662,
+        -0.003221499999999981
+      ],
+      "relative_ci": [
+        -0.14266186881681417,
+        -0.022866055365329922
+      ]
+    },
+    "evening": {
+      "events": 120,
+      "v1_mae_kW": 0.15324175,
+      "v2_mae_kW": 0.23492266666666667,
+      "difference_kW": 0.08168091666666666,
+      "relative_change": 0.5330199940072902,
+      "paired_batch_bootstrap_ci_kW": [
+        0.06533371875,
+        0.09605208125000003
+      ],
+      "relative_ci": [
+        0.3931067622553769,
+        0.6746731337726956
+      ]
+    },
+    "daytime": {
+      "events": 360,
+      "v1_mae_kW": 0.15239997222222224,
+      "v2_mae_kW": 0.10757888888888889,
+      "difference_kW": -0.044821083333333345,
+      "relative_change": -0.29410165028099494,
+      "paired_batch_bootstrap_ci_kW": [
+        -0.05454897222222223,
+        -0.0342183
+      ],
+      "relative_ci": [
+        -0.3403206193707848,
+        -0.2404204581175651
+      ]
+    }
+  },
+  "illustrative_asymmetric_cost": {
+    "v1": 0.22393672916666668,
+    "v2": 0.207124625
+  },
+  "example_gate_outcomes": {
+    "original": {
+      "decision": "HOLD",
+      "reason": "missing reviewer, review date or verified source"
+    },
+    "complete_hypothetical": {
+      "decision": "REJECT",
+      "reason": "interval supports missing benefit or excessive priority harm"
+    },
+    "outside_purpose": {
+      "decision": "REJECT",
+      "reason": "outside intended use"
+    }
+  },
+  "update_policies": {
+    "16_fixed": {
+      "spent": 16,
+      "refit_batches": [
+        11,
+        15,
+        19,
+        23
+      ],
+      "MAE_kW": {
+        "all": 0.2067172509259259,
+        "evening": 0.21825137513227513,
+        "daytime": 0.20287254285714285
+      }
+    },
+    "16_trigger": {
+      "spent": 0,
+      "refit_batches": [],
+      "MAE_kW": {
+        "all": 0.28188032142857145,
+        "evening": 0.288532,
+        "daytime": 0.27966309523809524
+      }
+    },
+    "8_fixed": {
+      "spent": 8,
+      "refit_batches": [
+        11,
+        15
+      ],
+      "MAE_kW": {
+        "all": 0.2779124363756613,
+        "evening": 0.28496340899470896,
+        "daytime": 0.2755621121693121
+      }
+    },
+    "8_trigger": {
+      "spent": 0,
+      "refit_batches": [],
+      "MAE_kW": {
+        "all": 0.28188032142857145,
+        "evening": 0.288532,
+        "daytime": 0.27966309523809524
+      }
+    }
+  },
+  "unadjusted_v1_mae_kW": {
+    "all": 0.28188032142857145,
+    "evening": 0.288532,
+    "daytime": 0.27966309523809524
+  }
+}
