@@ -15,7 +15,6 @@ Future work: data validation and modelling, model comparison and approval rules,
 
 - [Integrated architecture draft with illustrative diagrams and proposed calculations](docs/architecture/assignment-01/Service_Design_Review.md)
 - [Updated Power case brief for the team to verify](docs/lifecycle/assignment-01/Power_Case_Brief_Review.docx)
-- [Russian defence guide](docs/Defense_Guide_RU.md)
 - [AI assistance review record](docs/ai-declaration/AI_Assistance_Review.md)
 
 The course requires the team to create its own diagrams, analysis and architecture decision. The examples assist discussion; confirm official member names, check and adapt the assumptions, and complete the official disclosure before the final submission.
